@@ -1,0 +1,24 @@
+{
+  "name": "Frequency Oasis — Reverb Masterclass",
+  "short_name": "FO Reverb",
+  "description": "Reverb from start to finish: every type, every parameter, when to use it — and when not to. With a live audio playground.",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#071614",
+  "theme_color": "#071614",
+  "categories": ["education", "music", "entertainment"],
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" },
+    { "src": "icons/icon-180.png", "sizes": "180x180", "type": "image/png", "purpose": "any" }
+  ],
+  "shortcuts": [
+    { "name": "Playground", "short_name": "Playground", "description": "Hear every reverb type live", "url": "./#/playground", "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192" }] },
+    { "name": "Cheat Sheet", "short_name": "Cheat Sheet", "description": "Starting settings by source", "url": "./#/cheat-sheet", "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192" }] },
+    { "name": "Quiz", "short_name": "Quiz", "description": "12 scenario questions, pass at 10/12", "url": "./#/quiz", "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192" }] }
+  ]
+}
